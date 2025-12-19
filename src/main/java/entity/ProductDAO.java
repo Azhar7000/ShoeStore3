@@ -330,7 +330,7 @@ public class ProductDAO implements DAO<Product>
     }
 
     /**
-     * Delete a product
+     * Delete a product a
      */
     @Override
     public void delete(Product product) {
